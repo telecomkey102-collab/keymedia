@@ -1,0 +1,6 @@
+{
+  "name": "KeyMedia",
+  "description": "KeyMedia - A premium entertainment and pop-culture media aggregator with offline reading, AI daily briefings, interactive gaming and cinema feeds, and detailed media telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
